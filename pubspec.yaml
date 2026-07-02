@@ -1,0 +1,38 @@
+name: box_counter
+description: 박스 내 제품 수량 자동 카운트 및 번호 매기기 앱
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # 카메라로 사진 촬영 / 갤러리에서 선택
+  image_picker: ^1.1.2
+
+  # 이미지 디코딩, 분석, 텍스트/도형 그리기
+  image: ^4.2.0
+
+  # 앱 내부 저장 경로
+  path_provider: ^2.1.4
+
+  # 완성된 사진을 휴대폰 갤러리에 저장
+  gal: ^2.3.0
+
+  # 카메라/저장소 권한 요청
+  permission_handler: ^11.3.1
+
+  # 날짜 포맷
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
